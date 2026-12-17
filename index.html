@@ -262,7 +262,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
       <div>
         <div class="eyebrow label"><span>AI Engineer · Multiverse Computing</span><span>Basque Country, Spain</span></div>
         <h1 class="name" id="name"><span>Ander</span><span class="last">Alvarez Sanz</span></h1>
-        <p class="bio">I make AI models <b>smaller and faster</b> without losing what makes them useful, and I build <b>AI agents you can check</b>. My work spans LLM and computer-vision compression, hardware-aware inference, and agent reliability.</p>
+        <p class="bio">I make AI models <b>smaller and faster</b> without losing what makes them useful, and I build <b>AI agents you can check</b>. My work spans LLM, computer-vision and VLA compression, physical AI, hardware-aware inference, and agent reliability.</p>
         <div class="cta">
           <a class="btn pri" href="#contact">Get in touch</a>
           <a class="btn" href="https://www.linkedin.com/in/alvarezander/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -300,7 +300,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
           <p class="lead">Ander Álvarez is an AI engineer at Multiverse Computing, working across AI agents and model compression. His work spans efficient agent harnesses focused on verifiability and trust, and model optimization for agents running in the cloud or on resource-constrained hardware, from edge GPUs to specialized AI accelerators.</p>
           <dl class="facts">
             <div><dt>Based in</dt><dd>Irun, Basque Country, Spain</dd></div>
-            <div><dt>Works on</dt><dd>Agent verification, model compression, hardware-aware inference</dd></div>
+            <div><dt>Works on</dt><dd>Agent verification, model compression, physical AI, hardware-aware inference</dd></div>
             <div><dt>Studied</dt><dd>ESTIA, then an MSc at Cranfield University</dd></div>
             <div><dt>Languages</dt><dd>Basque, Spanish, French and English (native or bilingual), German (basic)</dd></div>
           </dl>
@@ -446,8 +446,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
         <article class="wcard">
           <div class="wtop"><span class="chip k-eng">Engineering</span><span class="label">Hardware</span></div>
           <h3>Compiling models for edge and GPU</h3>
-          <p>Compiled CNNs and LLMs for the Axelera Metis platform and for CUDA, and prepared client-safe deployment packages for industrial computer-vision models.</p>
-          <ul class="tags"><li>Axelera Metis</li><li>CUDA</li><li>CNNs</li><li>LLMs</li></ul>
+          <p>Compiled CNNs, LLMs and VLA models across diverse hardware targets—including Jetson Nano, RTX 5080, H200, Axelera Metis and Axelera Europa—and prepared client-safe deployment packages for industrial computer-vision models.</p>
+          <ul class="tags"><li>VLA models</li><li>Jetson Nano</li><li>RTX 5080</li><li>H200</li><li>Axelera Metis &amp; Europa</li></ul>
+        </article>
+        <article class="wcard">
+          <div class="wtop"><span class="chip k-eng">Engineering</span><span class="label">Physical AI · VLA</span></div>
+          <h3>Ash-droid compression &amp; post-training</h3>
+          <p>Compression, post-training and inference optimization for Ash-droid, reducing model footprint and latency while preserving policy performance on physical AI tasks.</p>
+          <ul class="tags"><li>Ash-droid</li><li>Compression</li><li>Post-training</li><li>Optimization</li></ul>
+        </article>
+        <article class="wcard">
+          <div class="wtop"><span class="chip k-eng">Engineering</span><span class="label">Physical AI · Robotics</span></div>
+          <h3>Real2sim2real, simulation &amp; RL</h3>
+          <p>Built real2sim2real pipelines and reinforcement-learning environments in MuJoCo and NVIDIA Isaac Sim, alongside deploying vision models on robotic hardware including a Unitree Go2 robot dog.</p>
+          <ul class="tags"><li>Real2sim2real</li><li>MuJoCo</li><li>Isaac Sim</li><li>RL</li><li>Unitree Go2</li></ul>
         </article>
         <article class="wcard">
           <div class="wtop"><span class="chip k-eng">Engineering</span><span class="label">LLM tooling</span></div>
@@ -526,11 +538,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
             <h3>AI Engineer</h3>
             <div class="org">Multiverse Computing</div>
             <ul class="pts">
-              <li>Compression pipelines for computer-vision models (YOLO family) and compact LLMs (Qwen3.5, Gemma 4), from profiling to recovery and evaluation.</li>
-              <li>Compiling CNNs and LLMs for Axelera Metis and CUDA.</li>
+              <li>Compression pipelines for computer-vision models (YOLO family) and compact LLMs (Qwen3.5, Gemma 4), plus compression, post-training and optimization for Ash-droid.</li>
+              <li>Compiling CNNs, LLMs and VLA models across diverse hardware: Jetson Nano, RTX 5080, H200, Axelera Metis, Axelera Europa and CUDA.</li>
               <li>Research on energy efficiency of local LLMs and on source-aware verification for agents (ProvenanceGuard).</li>
               <li>Agent systems with LangGraph and Google ADK, and a contribution merged into NVIDIA NVFlow.</li>
-              <li>Physical AI: deploying vision models on robotic hardware, including a Unitree Go2 robot dog.</li>
+              <li>Physical AI: building real2sim2real pipelines, simulation and RL workflows with MuJoCo and Isaac Sim, and deploying vision models on robotic hardware including a Unitree Go2 robot dog.</li>
             </ul>
           </li>
           <li>
@@ -584,9 +596,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
             <h3>Skills</h3>
             <dl class="sk">
               <dt>Model compression</dt><dd>Pruning · Quantization · Knowledge distillation · SFT · LoRA · RL post-training</dd>
-              <dt>Inference &amp; hardware</dt><dd>Hardware-aware inference · ONNX Runtime · Core ML · CUDA · Axelera Metis</dd>
+              <dt>Inference &amp; hardware</dt><dd>Hardware-aware inference · ONNX Runtime · Core ML · CUDA · Jetson Nano · RTX 5080 · H200 · Axelera Metis &amp; Europa</dd>
               <dt>Agents</dt><dd>LangGraph · Google ADK · MCP · Verification layers</dd>
-              <dt>Models</dt><dd>Computer vision (YOLO) · LLMs (Qwen, Gemma)</dd>
+              <dt>Models</dt><dd>Computer vision (YOLO) · LLMs (Qwen, Gemma) · VLAs (Ash-droid)</dd>
+              <dt>Physical AI &amp; sim</dt><dd>Real2sim2real · MuJoCo · NVIDIA Isaac Sim · RL</dd>
             </dl>
           </div>
           <div>
