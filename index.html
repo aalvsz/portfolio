@@ -369,35 +369,24 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
       </div>
     </header>
 
-    <p class="bio">I make AI models <strong>smaller and faster</strong> without losing what makes them useful, and I build <strong>AI agents you can verify</strong> — spanning model compression, physical AI, hardware-aware inference, and agent reliability.</p>
+    <p class="bio">I work across the lifecycle of <strong>LLMs, computer vision, and robotics (VLA)</strong> models — from simulation and post-training to compression, hardware compilation, and deployment — plus verifiable AI agents.</p>
 
     <div class="groups" id="items">
       <section aria-label="Work and research">
         <div class="group-label">Work &amp; research</div>
         <div>
           <article class="row" data-scene="tt">
-            <h2><button id="b-phys" aria-expanded="false" aria-controls="p-phys"><span class="t"><i class="dot" aria-hidden="true"></i>Physical AI &amp; Robotics</span><span class="meta">Multiverse · VLA</span></button></h2>
+            <h2><button id="b-phys" aria-expanded="false" aria-controls="p-phys"><span class="t"><i class="dot" aria-hidden="true"></i>Robotics &amp; Physical AI</span><span class="meta">VLAs · Sim · RL</span></button></h2>
             <div class="more" id="p-phys" hidden>
-              <p>Compression, post-training and inference optimization for Ash-droid, reducing footprint and latency while preserving policy performance. Built real2sim2real pipelines and RL environments in MuJoCo and NVIDIA Isaac Sim, and deployed vision models on robotic hardware including a Unitree Go2.</p>
-              <ul class="tags"><li>Ash-droid</li><li>Real2sim2real</li><li>MuJoCo</li><li>Isaac Sim</li><li>RL</li><li>Unitree Go2</li></ul>
-            </div>
-          </article>
-
-          <article class="row" data-scene="pg">
-            <h2><button id="b-pg" aria-expanded="false" aria-controls="p-pg"><span class="t"><i class="dot" aria-hidden="true"></i>ProvenanceGuard</span><span class="meta">arXiv · NVIDIA NVFlow</span></button></h2>
-            <div class="more" id="p-pg" hidden>
-              <p>Source-aware factuality verification for MCP-based LLM agents. Breaks answers into claims, routes each to its expected source, and catches cross-source conflation — flagging 138/139 expert-marked claims across 281 medical-agent traces. Merged upstream into NVIDIA NVFlow and presented as a poster at UC Berkeley.</p>
-              <p class="inline-links">
-                <a href="https://arxiv.org/abs/2606.18037" target="_blank" rel="noopener">Paper ↗</a>
-                <a href="https://github.com/NVIDIA/nvflow/pull/9" target="_blank" rel="noopener">NVFlow PR #9 ↗</a>
-              </p>
+              <p>Compression, post-training, and inference optimization for Ash-droid, reducing footprint and latency while preserving policy performance. Built real2sim2real pipelines and RL environments in MuJoCo and NVIDIA Isaac Sim, and deployed computer-vision models on robotic hardware including a Unitree Go2.</p>
+              <ul class="tags"><li>Ash-droid</li><li>VLA</li><li>Real2sim2real</li><li>MuJoCo</li><li>Isaac Sim</li><li>Unitree Go2</li></ul>
             </div>
           </article>
 
           <article class="row" data-scene="prune">
-            <h2><button id="b-comp" aria-expanded="false" aria-controls="p-comp"><span class="t"><i class="dot" aria-hidden="true"></i>Model Compression &amp; Energy</span><span class="meta">CV · LLMs · arXiv</span></button></h2>
+            <h2><button id="b-comp" aria-expanded="false" aria-controls="p-comp"><span class="t"><i class="dot" aria-hidden="true"></i>Model Compression &amp; Post-Training</span><span class="meta">LLMs · CV · arXiv</span></button></h2>
             <div class="more" id="p-comp" hidden>
-              <p>End-to-end compression pipelines for YOLO detectors (v8, 11, 26) and compact LLMs (Qwen3.5-0.8B, Gemma 4 E2B): profiling, pruning, quantization, distillation and SFT/RL recovery. Co-authored <em>Scaling Laws for Energy Efficiency of Local LLMs</em>, studying quality and energy tradeoffs including CPU-only systems.</p>
+              <p>End-to-end compression pipelines for YOLO detectors (v8, 11, 26) and compact LLMs (Qwen3.5-0.8B, Gemma 4 E2B): profiling, pruning, quantization, distillation, and SFT/RL quality recovery. Co-authored <em>Scaling Laws for Energy Efficiency of Local LLMs</em>, studying quality and energy tradeoffs including CPU-only systems.</p>
               <p class="inline-links">
                 <a href="https://arxiv.org/abs/2512.16531" target="_blank" rel="noopener">Energy scaling paper ↗</a>
               </p>
@@ -405,18 +394,21 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
           </article>
 
           <article class="row" data-scene="quant">
-            <h2><button id="b-hw" aria-expanded="false" aria-controls="p-hw"><span class="t"><i class="dot" aria-hidden="true"></i>Edge &amp; Multi-Target Inference</span><span class="meta">Hardware · Tooling</span></button></h2>
+            <h2><button id="b-hw" aria-expanded="false" aria-controls="p-hw"><span class="t"><i class="dot" aria-hidden="true"></i>Multi-Target Hardware Compilation</span><span class="meta">Edge · GPUs · NPUs</span></button></h2>
             <div class="more" id="p-hw" hidden>
-              <p>Compiled CNNs, LLMs and VLAs for Jetson Nano, RTX 5080, H200, Axelera Metis and Axelera Europa, plus client-safe industrial CV deployment packages. Built a Hugging Face LLM lifecycle toolkit (LoRA, SFT, provenance, serving) and paired full-COCO cross-runtime evaluation (PyTorch MPS vs. ONNX Runtime CPU, 5,000 images).</p>
-              <ul class="tags"><li>Jetson Nano</li><li>RTX 5080</li><li>H200</li><li>Axelera Metis &amp; Europa</li><li>ONNX</li><li>CUDA</li></ul>
+              <p>Compiled CNNs, LLMs, and VLA models across Jetson Nano, RTX 5080, H200, Axelera Metis, and Axelera Europa, and delivered client-safe deployment packages for industrial computer-vision models.</p>
+              <ul class="tags"><li>Jetson Nano</li><li>RTX 5080</li><li>H200</li><li>Axelera Metis &amp; Europa</li><li>CUDA</li></ul>
             </div>
           </article>
 
-          <article class="row" data-scene="kd">
-            <h2><button id="b-ag" aria-expanded="false" aria-controls="p-ag"><span class="t"><i class="dot" aria-hidden="true"></i>Agents &amp; Ongoing Research</span><span class="meta">LangGraph · ADK · R&amp;D</span></button></h2>
-            <div class="more" id="p-ag" hidden>
-              <p>Dynamic agent systems with LangGraph, Google ADK and MCP, plus local medical-agent prototypes (FHIR, PubMed, on-device iPhone routing). Ongoing research includes <strong>RAVEN</strong> (exactness-first speculative decoding on Qwen3-4B) and <strong>Fused Memory</strong> (hybrid memory for agents).</p>
-              <ul class="tags"><li>LangGraph</li><li>Google ADK</li><li>MCP</li><li>RAVEN</li><li>Fused Memory</li></ul>
+          <article class="row" data-scene="pg">
+            <h2><button id="b-pg" aria-expanded="false" aria-controls="p-pg"><span class="t"><i class="dot" aria-hidden="true"></i>ProvenanceGuard &amp; Agent Systems</span><span class="meta">arXiv · NVIDIA NVFlow</span></button></h2>
+            <div class="more" id="p-pg" hidden>
+              <p>Source-aware factuality verification for MCP-based LLM agents, catching 138/139 expert-flagged claims across 281 agent traces. Merged upstream into NVIDIA NVFlow and presented as a poster at UC Berkeley. Also built agent systems with LangGraph and Google ADK, and researching <strong>RAVEN</strong> (exactness-first speculative decoding on Qwen3-4B).</p>
+              <p class="inline-links">
+                <a href="https://arxiv.org/abs/2606.18037" target="_blank" rel="noopener">Paper ↗</a>
+                <a href="https://github.com/NVIDIA/nvflow/pull/9" target="_blank" rel="noopener">NVFlow PR #9 ↗</a>
+              </p>
             </div>
           </article>
         </div>
@@ -438,7 +430,7 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
             </div>
           </article>
 
-          <article class="row" data-scene="tt">
+          <article class="row" data-scene="kd">
             <h2><button id="b-exp" aria-expanded="false" aria-controls="p-exp"><span class="t"><i class="dot" aria-hidden="true"></i>Experience</span><span class="meta">2022 – Present</span></button></h2>
             <div class="more" id="p-exp" hidden>
               <ul class="sub-list">
@@ -603,7 +595,8 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
         shapes.forEach(sh => {
           const w = sh[1] * q, h = sh[0] * q;
           for (let a = 0; a < sh[0]; a++) for (let b = 0; b < sh[1]; b++) {
-            const d = dots.find(z => z.core === k++);
+            const slot = k++;
+            const d = dots.find(z => z.core === slot);
             d.x1 = x + (b + .5) * q;
             d.y1 = cy - h / 2 + (a + .5) * q;
           }
