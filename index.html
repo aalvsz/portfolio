@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Ander Alvarez Sanz, AI Research Engineer from Spain. Compression, post-training, RL, simulation, hardware compilation and deployment for LLMs, computer vision and robotics models.">
+<meta name="description" content="Ander Alvarez Sanz, AI Research Engineer from Spain. Smaller, faster models for language, vision, and robotics.">
 <title>Ander Alvarez Sanz</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,8 +62,8 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .col{
   display:flex;
   flex-direction:column;
-  gap:clamp(18px,3vh,34px);
-  padding:clamp(24px,4.2vh,46px) clamp(22px,3.6vw,56px);
+  gap:clamp(22px,3.6vh,40px);
+  padding:clamp(28px,4.8vh,52px) clamp(24px,3.8vw,60px);
 }
 
 /* Header & bio */
@@ -96,9 +96,9 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
   margin-top:3px;
 }
 .bio{
-  font-size:clamp(16px,min(1.35vw,2.4vh),19.5px);
-  line-height:1.45;
-  max-width:44ch;
+  font-size:clamp(16.5px,min(1.4vw,2.5vh),20.5px);
+  line-height:1.48;
+  max-width:38ch;
   text-wrap:pretty;
 }
 .bio strong{font-weight:600}
@@ -107,7 +107,7 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .groups{
   display:flex;
   flex-direction:column;
-  gap:clamp(18px,2.8vh,28px);
+  gap:clamp(22px,3.4vh,34px);
 }
 .group-label{
   font-family:var(--f-mono);
@@ -130,11 +130,11 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
   box-sizing:border-box;
   cursor:pointer;
   width:100%;
-  min-height:clamp(40px,5.2vh,52px);
+  min-height:clamp(44px,5.4vh,56px);
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:14px;
+  gap:16px;
   transition:color .18s;
 }
 .row button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -159,9 +159,9 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .row button:hover .dot,.row.on button .dot{background:var(--accent);transform:scale(1.25)}
 
 .more{
-  padding:2px 0 clamp(14px,2vh,20px) 15px;
+  padding:2px 0 clamp(16px,2.4vh,22px) 15px;
   font-size:14.5px;
-  line-height:1.52;
+  line-height:1.56;
   color:var(--soft);
 }
 .more p{max-width:52ch;color:var(--ink)}
@@ -188,20 +188,6 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
   grid-column:1/-1;
   font-size:13.5px;
   color:var(--soft);
-}
-.tags{
-  display:flex;
-  flex-wrap:wrap;
-  gap:5px;
-  margin-top:10px;
-}
-.tags li{
-  font-family:var(--f-mono);
-  font-size:11px;
-  padding:2px 7px;
-  border-radius:4px;
-  background:color-mix(in srgb,var(--line) 48%,transparent);
-  color:var(--ink);
 }
 .inline-links{
   display:flex;
@@ -369,17 +355,19 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
       </div>
     </header>
 
-    <p class="bio">I’m an AI Research Engineer from Spain. I work on <strong>compression, post-training, RL, simulation, hardware compilation, and deployment</strong> for LLMs, computer vision, and robotics models.</p>
+    <p class="bio">I’m an AI Research Engineer from Spain. I build <strong>smaller, faster models</strong> for language, vision, and robotics — and take them to real hardware.</p>
 
     <div class="groups" id="items">
       <section aria-label="Work and research">
         <div class="group-label">Work &amp; research</div>
         <div>
           <article class="row" data-scene="tt">
-            <h2><button id="b-rob" aria-expanded="false" aria-controls="p-rob"><span class="t"><i class="dot" aria-hidden="true"></i>Robotics Model Development</span><span class="meta">VLAs · Ash-droid</span></button></h2>
+            <h2><button id="b-rob" aria-expanded="false" aria-controls="p-rob"><span class="t"><i class="dot" aria-hidden="true"></i>Robotics Model Development</span><span class="meta">Ash-droid</span></button></h2>
             <div class="more" id="p-rob" hidden>
-              <p>Compression, post-training, and inference optimization for Ash-droid, reducing footprint and latency while preserving policy performance, alongside deploying computer-vision models on robotic hardware including a Unitree Go2.</p>
-              <ul class="tags"><li>Ash-droid</li><li>VLA</li><li>Post-training</li><li>Optimization</li><li>Unitree Go2</li></ul>
+              <p>Compression, post-training, and optimization for Ash-droid, cutting footprint and latency while preserving policy performance. Also deployed vision models on robotic hardware including a Unitree Go2.</p>
+              <p class="inline-links">
+                <a href="https://molmospaces.allen.ai/leaderboard" target="_blank" rel="noopener">MolmoSpaces leaderboard ↗</a>
+              </p>
             </div>
           </article>
 
@@ -387,14 +375,13 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
             <h2><button id="b-sim" aria-expanded="false" aria-controls="p-sim"><span class="t"><i class="dot" aria-hidden="true"></i>Real2Sim2Real &amp; RL Pipeline</span><span class="meta">MuJoCo · Isaac Sim</span></button></h2>
             <div class="more" id="p-sim" hidden>
               <p>Built real2sim2real pipelines and reinforcement-learning environments in MuJoCo and NVIDIA Isaac Sim for robotics simulation and policy training.</p>
-              <ul class="tags"><li>Real2sim2real</li><li>MuJoCo</li><li>Isaac Sim</li><li>RL</li></ul>
             </div>
           </article>
 
           <article class="row" data-scene="prune">
-            <h2><button id="b-comp" aria-expanded="false" aria-controls="p-comp"><span class="t"><i class="dot" aria-hidden="true"></i>Model Compression &amp; Post-Training</span><span class="meta">LLMs · CV · Patent</span></button></h2>
+            <h2><button id="b-comp" aria-expanded="false" aria-controls="p-comp"><span class="t"><i class="dot" aria-hidden="true"></i>Model Compression</span><span class="meta">Paper · Patent</span></button></h2>
             <div class="more" id="p-comp" hidden>
-              <p>End-to-end compression pipelines for YOLO detectors (v8, 11, 26) and LLMs (including Qwen3.5-0.8B and Gemma 4 E2B): profiling, pruning, quantization, distillation, and SFT/RL recovery. Co-inventor on an <strong>image cleaning patent</strong>, and co-author of <em>Scaling Laws for Energy Efficiency of Local LLMs</em>.</p>
+              <p>End-to-end compression and recovery pipelines for YOLO detectors and compact LLMs (Qwen, Gemma). Co-inventor on an <strong>image cleaning patent</strong>, and co-author of <em>Scaling Laws for Energy Efficiency of Local LLMs</em>.</p>
               <p class="inline-links">
                 <a href="https://arxiv.org/abs/2512.16531" target="_blank" rel="noopener">Energy scaling paper ↗</a>
               </p>
@@ -402,17 +389,16 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
           </article>
 
           <article class="row" data-scene="quant">
-            <h2><button id="b-hw" aria-expanded="false" aria-controls="p-hw"><span class="t"><i class="dot" aria-hidden="true"></i>Inference Optimization &amp; Compilation</span><span class="meta">RAVEN Patent · Edge &amp; GPUs</span></button></h2>
+            <h2><button id="b-hw" aria-expanded="false" aria-controls="p-hw"><span class="t"><i class="dot" aria-hidden="true"></i>Inference &amp; Compilation</span><span class="meta">RAVEN · Hardware</span></button></h2>
             <div class="more" id="p-hw" hidden>
-              <p>Co-inventor of <strong>RAVEN</strong> (patent), an exactness-first speculative-decoding technique for LLM inference optimization evaluated on Qwen3-4B. Compiled CNNs, LLMs, and VLA models across Jetson Nano, RTX 5080, H200, Axelera Metis, and Axelera Europa, and delivered client-safe deployment packages for industrial computer vision.</p>
-              <ul class="tags"><li>RAVEN (Patent)</li><li>Jetson Nano</li><li>RTX 5080</li><li>H200</li><li>Axelera Metis &amp; Europa</li><li>CUDA</li></ul>
+              <p>Co-inventor of <strong>RAVEN</strong> (patent), an exactness-first speculative-decoding method for LLM inference. Compiled models across edge devices, GPUs, and accelerators — Jetson Nano, RTX 5080, H200, and Axelera Metis &amp; Europa.</p>
             </div>
           </article>
 
           <article class="row" data-scene="pg">
-            <h2><button id="b-pg" aria-expanded="false" aria-controls="p-pg"><span class="t"><i class="dot" aria-hidden="true"></i>ProvenanceGuard &amp; Agent Systems</span><span class="meta">arXiv · NVIDIA NVFlow</span></button></h2>
+            <h2><button id="b-pg" aria-expanded="false" aria-controls="p-pg"><span class="t"><i class="dot" aria-hidden="true"></i>ProvenanceGuard</span><span class="meta">arXiv · NVFlow</span></button></h2>
             <div class="more" id="p-pg" hidden>
-              <p>Source-aware factuality verification for MCP-based LLM agents, catching 138/139 expert-flagged claims across 281 agent traces. Merged upstream into NVIDIA NVFlow and presented as a poster at UC Berkeley. Also built agent systems with LangGraph and Google ADK.</p>
+              <p>Source-aware factuality verification for MCP-based agents. Presented at the Agentic AI Summit at UC Berkeley, merged upstream into NVIDIA NVFlow, and used in a production agentic system.</p>
               <p class="inline-links">
                 <a href="https://arxiv.org/abs/2606.18037" target="_blank" rel="noopener">Paper ↗</a>
                 <a href="https://github.com/NVIDIA/nvflow/pull/9" target="_blank" rel="noopener">NVFlow PR #9 ↗</a>
@@ -442,7 +428,7 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
             <h2><button id="b-exp" aria-expanded="false" aria-controls="p-exp"><span class="t"><i class="dot" aria-hidden="true"></i>Experience</span><span class="meta">2022 – Present</span></button></h2>
             <div class="more" id="p-exp" hidden>
               <ul class="sub-list">
-                <li><b>Multiverse Computing</b><span class="when">Aug 2025 – Now</span><span class="desc">AI Engineer — model compression, physical AI &amp; VLAs, multi-target compilation, and verifiable agents.</span></li>
+                <li><b>Multiverse Computing</b><span class="when">Aug 2025 – Now</span><span class="desc">AI Research Engineer — efficient models across robotics, vision, and language, plus verifiable agents.</span></li>
                 <li><b>IDEKO Centro Tecnológico</b><span class="when">Feb – Jul 2025</span><span class="desc">ML Research Engineer — deep-learning mechanical analysis (98% accuracy vs. FEM) with evolutionary multi-objective optimization.</span></li>
                 <li><b>Safran Helicopter Engines</b><span class="when">2022 – 2024</span><span class="desc">Aerothermal Engineer (work-study) — Python aerothermal simulation tool for high-pressure turbines.</span></li>
                 <li><b>IKERLAN</b><span class="when">Feb – Mar 2022</span><span class="desc">Embedded Software Intern — C++ and ROS2 for autonomous driving.</span></li>
@@ -771,7 +757,7 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
           txt(s, xR + 12, y + bh * .56, col.ink, 'left', BODY);
         });
 
-        setNote('<b>cross-source conflation</b> · Claim 2 → block · 138/139 caught');
+        setNote('<b>cross-source conflation</b> · Claim 2 → block');
       }
     };
   })();
