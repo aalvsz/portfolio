@@ -369,24 +369,32 @@ a:hover{color:var(--accent);text-decoration-color:var(--accent)}
       </div>
     </header>
 
-    <p class="bio">I’m an AI Research Engineer from Spain. I work on <strong>compression, post-training, RL, simulation, hardware compilation, and deployment</strong> for LLMs (0.8B–4B), computer vision, and robotics models.</p>
+    <p class="bio">I’m an AI Research Engineer from Spain. I work on <strong>compression, post-training, RL, simulation, hardware compilation, and deployment</strong> for LLMs, computer vision, and robotics models.</p>
 
     <div class="groups" id="items">
       <section aria-label="Work and research">
         <div class="group-label">Work &amp; research</div>
         <div>
           <article class="row" data-scene="tt">
-            <h2><button id="b-phys" aria-expanded="false" aria-controls="p-phys"><span class="t"><i class="dot" aria-hidden="true"></i>Robotics &amp; Physical AI</span><span class="meta">VLAs · Sim · RL</span></button></h2>
-            <div class="more" id="p-phys" hidden>
-              <p>Compression, post-training, and inference optimization for Ash-droid, reducing footprint and latency while preserving policy performance. Built real2sim2real pipelines and RL environments in MuJoCo and NVIDIA Isaac Sim, and deployed computer-vision models on robotic hardware including a Unitree Go2.</p>
-              <ul class="tags"><li>Ash-droid</li><li>VLA</li><li>Real2sim2real</li><li>MuJoCo</li><li>Isaac Sim</li><li>Unitree Go2</li></ul>
+            <h2><button id="b-rob" aria-expanded="false" aria-controls="p-rob"><span class="t"><i class="dot" aria-hidden="true"></i>Robotics Model Development</span><span class="meta">VLAs · Ash-droid</span></button></h2>
+            <div class="more" id="p-rob" hidden>
+              <p>Compression, post-training, and inference optimization for Ash-droid, reducing footprint and latency while preserving policy performance, alongside deploying computer-vision models on robotic hardware including a Unitree Go2.</p>
+              <ul class="tags"><li>Ash-droid</li><li>VLA</li><li>Post-training</li><li>Optimization</li><li>Unitree Go2</li></ul>
+            </div>
+          </article>
+
+          <article class="row" data-scene="kd">
+            <h2><button id="b-sim" aria-expanded="false" aria-controls="p-sim"><span class="t"><i class="dot" aria-hidden="true"></i>Real2Sim2Real &amp; RL Pipeline</span><span class="meta">MuJoCo · Isaac Sim</span></button></h2>
+            <div class="more" id="p-sim" hidden>
+              <p>Built real2sim2real pipelines and reinforcement-learning environments in MuJoCo and NVIDIA Isaac Sim for robotics simulation and policy training.</p>
+              <ul class="tags"><li>Real2sim2real</li><li>MuJoCo</li><li>Isaac Sim</li><li>RL</li></ul>
             </div>
           </article>
 
           <article class="row" data-scene="prune">
             <h2><button id="b-comp" aria-expanded="false" aria-controls="p-comp"><span class="t"><i class="dot" aria-hidden="true"></i>Model Compression &amp; Post-Training</span><span class="meta">LLMs · CV · Patent</span></button></h2>
             <div class="more" id="p-comp" hidden>
-              <p>End-to-end compression pipelines for YOLO detectors (v8, 11, 26) and LLMs (0.8B–4B, including Qwen3.5-0.8B and Gemma 4 E2B): profiling, pruning, quantization, distillation, and SFT/RL recovery. Co-inventor on an <strong>image cleaning patent</strong>, and co-author of <em>Scaling Laws for Energy Efficiency of Local LLMs</em>.</p>
+              <p>End-to-end compression pipelines for YOLO detectors (v8, 11, 26) and LLMs (including Qwen3.5-0.8B and Gemma 4 E2B): profiling, pruning, quantization, distillation, and SFT/RL recovery. Co-inventor on an <strong>image cleaning patent</strong>, and co-author of <em>Scaling Laws for Energy Efficiency of Local LLMs</em>.</p>
               <p class="inline-links">
                 <a href="https://arxiv.org/abs/2512.16531" target="_blank" rel="noopener">Energy scaling paper ↗</a>
               </p>
